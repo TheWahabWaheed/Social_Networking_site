@@ -1,4 +1,4 @@
-# MERN Online Book Store
+# MERN Online Social Networking Site
 
 This is a full MERN (MongoDB, Express, React, Node.js) stack project.  
 It includes a backend API built with Node/Express and a responsive frontend built with React.
